@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <title>لوحة التحكم - ريفلكس إجو</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <header class="navbar">
+        <div class="container nav-container">
+            <div class="logo">
+                <i class="fa-solid fa-graduation-cap"></i>
+                <span>ريفلكس إجو</span>
+            </div>
+            <nav class="nav-links">
+                <a href="index.html">الرئيسية</a>
+                <a href="courses.html">الكورسات</a>
+                <a href="dashboard.html" class="active">لوحة التحكم</a>
+            </nav>
+            <div class="nav-auth">
+                <span class="user-name"><i class="fa-solid fa-user-circle"></i> أحمد محمد</span>
+            </div>
+        </div>
+    </header>
+
+    <div class="container section">
+        <div class="section-title" style="text-align: right;">
+            <h2>أهلاً بك، أحمد!</h2>
+            <p>تابع تقدمك في الدورات المسجل بها</p>
+        </div>
+
+        <div class="dashboard-stats">
+            <div class="stat-card">
+                <i class="fa-solid fa-book-open"></i>
+                <div>
+                    <h3>٣</h3>
+                    <p>الكورسات المسجلة</p>
+                </div>
+            </div>
+            <div class="stat-card">
+                <i class="fa-solid fa-trophy"></i>
+                <div>
+                    <h3>١</h3>
+                    <p>الشهادات المكتسبة</p>
+                </div>
+            </div>
+            <div class="stat-card">
+                <i class="fa-solid fa-clock-rotate-left"></i>
+                <div>
+                    <h3>١٢ ساعة</h3>
+                    <p>وقت التعلم</p>
+                </div>
+            </div>
+        </div>
+
+        <h3 style="margin-top: 40px; margin-bottom: 20px;">كورساتي الحالية</h3>
+        <div class="courses-grid">
+            <div class="course-card">
+                <div class="course-img" style="background: linear-gradient(135deg, #6366f1, #a855f7);">
+                    <i class="fa-solid fa-code"></i>
+                </div>
+                <div class="course-body">
+                    <span class="badge">برمجة</span>
+                    <h3>تطوير واجهات الويب الشاملة</h3>
+                    <div class="progress-bar">
+                        <div class="progress" style="width: 65%;"></div>
+                    </div>
+                    <span class="progress-text">التقدم: 65%</span>
+                    <div class="course-footer" style="margin-top: 15px;">
+                        <a href="course-details.html" class="btn-primary" style="width: 100%; text-align: center;">متابعة التعلم</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <footer class="footer">
+        <div class="container">
+            <p>جميع الحقوق محفوظة © 2026 منصة ريفلكس التعليمية.</p>
+        </div>
+    </footer>
+</body>
+</html>

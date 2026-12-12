@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <title>منصة ريفلكس التعليمية</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- شريط التنقل العلوي -->
+    <header class="navbar">
+        <div class="container nav-container">
+            <div class="logo">
+                <i class="fa-solid fa-graduation-cap"></i>
+                <span>ريفلكس إجو</span>
+            </div>
+            <nav class="nav-links">
+                <a href="index.html" class="active">الرئيسية</a>
+                <a href="courses.html">الكورسات</a>
+                <a href="dashboard.html">لوحة التحكم</a>
+                <a href="#about">من نحن</a>
+            </nav>
+            <div class="nav-auth">
+                <a href="dashboard.html" class="btn-primary">حسابي</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- القسم الرئيسي -->
+    <section class="hero">
+        <div class="container hero-content">
+            <h1>ابحث عن شغفك وتعلّم مهارات المستقبل</h1>
+            <p>منصة تعليمية متكاملة تقدم لك أفضل الدورات التدريبية بأعلى جودة مع خبراء في كل المجالات.</p>
+            <div class="hero-search">
+                <input type="text" placeholder="ما الذي تريد أن تتعلمه اليوم؟">
+                <button><i class="fa-solid fa-search"></i> بحث</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- قسم الكورسات المميزة -->
+    <section class="container section">
+        <div class="section-title">
+            <h2>الكورسات الأكثر طلباً</h2>
+            <p>تعلّم من الصفر حتى الاحتراف بأحدث الطرق العملية</p>
+        </div>
+        <div class="courses-grid">
+            <div class="course-card">
+                <div class="course-img" style="background: linear-gradient(135deg, #6366f1, #a855f7);">
+                    <i class="fa-solid fa-code"></i>
+                </div>
+                <div class="course-body">
+                    <span class="badge">برمجة</span>
+                    <h3>تطوير واجهات الويب الشاملة</h3>
+                    <p>تعلم HTML, CSS, JavaScript واحتراف بناء مواقع الويب الحديثة.</p>
+                    <div class="course-footer">
+                        <span class="price">مجاناً</span>
+                        <a href="course-details.html" class="btn-text">التفاصيل <i class="fa-solid fa-arrow-left"></i></a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="course-card">
+                <div class="course-img" style="background: linear-gradient(135deg, #3b82f6, #1d4ed8);">
+                    <i class="fa-solid fa-chart-line"></i>
+                </div>
+                <div class="course-body">
+                    <span class="badge">تسويق</span>
+                    <h3>التسويق الرقمي وإدارة الحملات</h3>
+                    <p>دليل شامل للوصول للعملاء وزيادة المبيعات عبر منصات التواصل.</p>
+                    <div class="course-footer">
+                        <span class="price">$25</span>
+                        <a href="course-details.html" class="btn-text">التفاصيل <i class="fa-solid fa-arrow-left"></i></a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="course-card">
+                <div class="course-img" style="background: linear-gradient(135deg, #10b981, #047857);">
+                    <i class="fa-solid fa-pen-nib"></i>
+                </div>
+                <div class="course-body">
+                    <span class="badge">تصميم</span>
+                    <h3>أساسيات تصميم واجهات المستخدم UI/UX</h3>
+                    <p>صمم تجارب استخدام مذهلة ومواقع جذابة باستخدام Figma.</p>
+                    <div class="course-footer">
+                        <span class="price">$19</span>
+                        <a href="course-details.html" class="btn-text">التفاصيل <i class="fa-solid fa-arrow-left"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- الفوتر -->
+    <footer class="footer">
+        <div class="container">
+            <p>جميع الحقوق محفوظة © 2026 منصة ريفلكس التعليمية.</p>
+        </div>
+    </footer>
+</body>
+</html>
